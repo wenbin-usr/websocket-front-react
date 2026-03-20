@@ -1,0 +1,231 @@
+.wsTestApp {
+  min-height: 100svh;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 16px;
+}
+
+.wsLayout {
+  height: calc(100svh - 32px);
+  display: flex;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.wsLeft {
+  width: 360px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.wsRight {
+  flex: 1;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.wsTitle {
+  margin: 0 0 12px;
+  font-size: 18px;
+  letter-spacing: 0.2px;
+  color: var(--text-h);
+}
+
+.wsGroup {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wsLabel {
+  font-size: 14px;
+  color: var(--text);
+}
+
+.wsInput {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  background: transparent;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: var(--text-h);
+  outline: none;
+}
+
+.wsInput:focus-visible {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 2px var(--accent-bg);
+}
+
+.wsTextarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  background: transparent;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: var(--text-h);
+  outline: none;
+  resize: vertical;
+}
+
+.wsTextarea:focus-visible {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 2px var(--accent-bg);
+}
+
+.wsButtons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.wsBtn {
+  flex: 1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-h);
+  cursor: pointer;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.wsBtn:hover {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 2px var(--accent-bg);
+}
+
+.wsBtn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.wsBtnPrimary {
+  border-color: transparent;
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+
+.wsBtnFull {
+  flex: 1;
+}
+
+.wsStatus {
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.wsStatusKey {
+  margin-right: 8px;
+}
+
+.wsStatusValue {
+  font-weight: 700;
+  color: var(--text-h);
+  text-transform: lowercase;
+}
+
+.wsStatusOk {
+  color: #16a34a;
+}
+
+.wsStatusErr {
+  color: #dc2626;
+}
+
+.wsRightHeader {
+  color: var(--text-h);
+  font-size: 16px;
+  margin-bottom: 12px;
+  letter-spacing: 0.2px;
+}
+
+.wsLog {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0;
+  border-radius: 10px;
+  background: var(--code-bg);
+  color: var(--text-h);
+}
+
+.wsLogEmpty {
+  padding: 18px;
+  color: var(--text);
+}
+
+.wsLogRow {
+  display: flex;
+  gap: 12px;
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
+  background: transparent;
+}
+
+.wsLogTime {
+  width: 84px;
+  flex: 0 0 auto;
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.wsLogDirection {
+  width: 140px;
+  flex: 0 0 auto;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.wsLogMessage {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.wsLogOut {
+  border-left: 3px solid rgba(34, 197, 94, 0.65);
+}
+
+.wsLogIn {
+  border-left: 3px solid rgba(59, 130, 246, 0.65);
+}
+
+.wsLogSystem {
+  border-left: 3px solid rgba(170, 59, 255, 0.65);
+}
+
+@media (max-width: 980px) {
+  .wsLayout {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .wsLeft {
+    width: 100%;
+  }
+
+  .wsRight {
+    min-height: 60svh;
+  }
+}
+
